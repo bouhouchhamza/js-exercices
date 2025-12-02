@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <div>
+            <label for="">loan amount</label>
+            <input id="loan_amount" type="number">
+        </div>
+        <div>
+            <label for="">duration</label>
+            <input id="duree" type="number">
+            <select name="" id="duree_sele">
+                <option value="Years">Years</option>
+                <option value="Mounth">Mounth</option>
+            </select>
+        </div>
+        <div>
+            <label for="">salary</label>
+            <input id="salari" type="number">
+        </div>
+        <button id="subm" type="submit">Submit</button>
+    </section>
+
+    <p id="result"></p>
+</body>
+
+
+<script>
+    const amount=document.getElementById("loan_amount").value;
+    const duree=document.getElementById("duree").value;
+    const salire=document.getElementById("salari").value;
+    const duree_time=document.getElementById("duree_sele").value;
+    const subbtn=document.getElementById("subm");
+    const resu=document.getElementById("result");
+
+    subbtn.addEventListener("click", (e)=> {  
+        e.preventDefault; 
+         if(duree_time === Years){
+            month=12*duree;
+        }else{
+            duree=MOUNTH
+        } 
+        console.log(duree)
+        
+
+        
+    })
+    
+
+
+
+
+
+
+
+    
+    
+
+
+
+</script>
+</html>
